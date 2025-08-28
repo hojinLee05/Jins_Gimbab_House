@@ -21,4 +21,10 @@ int main() {
 	std::cout << "\nTo share warm, tasty Korean street food, \nintroduce people to Korean cuisine, \nand help Koreans abroad relive their childhood memories.";
 	std::cout << "\n";
 
+	std::cout << "\nProducts:\n  ";
+	std::cout << "[Gimbab]\n";
+	std::cout << "\t - Original Gimbab, \n\t - Tuna Mayo Gimbab, \n\t - Bulgogi Gimbab, \n\t - Spicy Pork Gimbab, \n\t - Salad Gimbab \n\n ";
+	std::cout << " [Ramen]\n";
+	std::cout << "\t - Original Spicy Ramen, \n\t - Cream Ramen, \n\t - Fried Spicy Ramen, \n\t - Seafood Ramen, \n\t - Cheese Ramen \n\n ";
+
 }
