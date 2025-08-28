@@ -17,4 +17,8 @@ int main() {
 	std::cout << " Jin's Gimbab House\n";
 	std::cout << "+-+-+-+-+-+-+-+-+-+-+ \n";
 
+	std::cout << "\nMission Statement: ";
+	std::cout << "\nTo share warm, tasty Korean street food, \nintroduce people to Korean cuisine, \nand help Koreans abroad relive their childhood memories.";
+	std::cout << "\n";
+
 }
