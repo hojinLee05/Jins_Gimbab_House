@@ -13,5 +13,8 @@
 #include <iostream>
 
 int main() {
+	std::cout << "+-+-+-+-+-+-+-+-+-+-+ \n";
+	std::cout << " Jin's Gimbab House\n";
+	std::cout << "+-+-+-+-+-+-+-+-+-+-+ \n";
 
 }
