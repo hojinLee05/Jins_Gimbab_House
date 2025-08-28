@@ -1,0 +1,13 @@
+//===========================================================================
+// Hojin Lee
+// Date: 8/26/2025
+// Course: CSCN 111-005
+// Introduction to C++ Computer Program
+
+// This program provides a business model with mission and product detail 
+// and services provided by Jin's Gimbab House.
+//===========================================================================
+
+
+// Preprocessor Libraries
+#include <iostream>
