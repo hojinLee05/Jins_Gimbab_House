@@ -27,4 +27,9 @@ int main() {
 	std::cout << " [Ramen]\n";
 	std::cout << "\t - Original Spicy Ramen, \n\t - Cream Ramen, \n\t - Fried Spicy Ramen, \n\t - Seafood Ramen, \n\t - Cheese Ramen \n\n ";
 
+	std::cout << "Thank you for your interest in Jin's Gimbab House! \n\n";
+
+	std::cout << "\n \t\t\t\t-Copyright 8/26/2025 \n";
+
+	return 0;
 }
